@@ -1,0 +1,140 @@
+
+
+main {
+    padding: 2rem;
+}
+
+/* Projets section */
+.projets h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    color: #0071e3; /* Couleur primaire */
+}
+/* Projets section */
+
+
+.projet-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.projet-card {
+    background: var(--accent);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    /* pas d'animation */
+}
+
+.projet-title {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--primary);
+    color: var(--foreground);
+    border: none;
+    padding: 1rem;
+    width: 100%;
+    text-align: left;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border-radius: var(--border-radius);
+}
+
+.projet-title:hover {
+    background: #005bb5;
+}
+
+.chevron {
+    display: inline-block;
+    width: 1.2em;
+    height: 1.2em;
+    margin-left: 0.5em;
+    transition: transform 0.3s;
+}
+.chevron::before {
+    content: '';
+    display: block;
+    width: 0.7em;
+    height: 0.7em;
+    border-right: 3px solid var(--foreground, #fff);
+    border-bottom: 3px solid var(--foreground, #fff);
+    transform: rotate(45deg);
+    margin: auto;
+    margin-top: 0.2em;
+}
+.projet-card.active .chevron {
+    transform: rotate(90deg);
+}
+
+.projet-content {
+    margin-top: 1rem;
+    display: none;
+    color: var(--foreground);
+}
+
+.projet-card.active .projet-content {
+    display: block;
+}
+.competence-tags {
+    margin: 0.7em 0 0.7em 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+}
+
+.competence-tag {
+    display: inline-block;
+    background: #0071e3;
+    color: #fff;
+    padding: 0.35em 1em;
+    border-radius: 20px;
+    font-size: 0.98em;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    max-width: 140px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: background 0.2s;
+}
+
+.competence-tag:hover {
+    background: #005bb5;
+}
+.github-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    background: #23272e;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5em 1.2em;
+    font-size: 1em;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: background 0.2s, color 0.2s;
+    cursor: pointer;
+}
+.github-btn:hover {
+    background: #0071e3;
+    color: #fff;
+}
+.github-logo {
+    width: 1.3em;
+    height: 1.3em;
+    vertical-align: middle;
+}
+.projet-content {
+    text-align: justify;
+    line-height: 1.7;
+}
+.projet-content ul {
+    line-height: 1.5;
+    margin-bottom: 0.7em;
+}
