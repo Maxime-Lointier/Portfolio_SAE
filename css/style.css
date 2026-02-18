@@ -33,7 +33,28 @@ header {
     top: 0;
     z-index: 100;
 }
+.intro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center; /* Centre le contenu */
+    gap: 2rem;
+    position: relative; /* Pour positionner la photo en absolu */
+}
 
+.intro-text {
+    text-align: center; /* Centre le texte */
+}
+
+#photo_cv {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    position: absolute; /* Positionnement absolu */
+    right: 0; /* Colle à droite */
+}
 
 nav ul {
     display: flex;
@@ -414,6 +435,15 @@ a:hover, a:focus {
     body {
         font-size: 16px; /* Réduit la taille du texte */
         padding: 0; /* Supprime les marges inutiles */
+    }
+    .intro {
+        flex-direction: column; /* Retour en colonne sur mobile */
+        text-align: center;
+    }
+    
+    #photo_cv {
+        width: 120px; /* Plus petit sur mobile */
+        height: 120px;
     }
 
     /* Ajuste la grille des compétences */
